@@ -6,14 +6,14 @@ test('test', async ({ page }) => {
 	await page.getByRole('textbox', { name: 'Work email*' }).click();
 	await page
 		.getByRole('textbox', { name: 'Work email*' })
-		.fill('simbarashemapisa66@gmail.com');
+		.fill('simbadev30@gmail.com');
 	await expect(page.getByRole('textbox', { name: 'Work email*' })).toHaveValue(
-		'simbarashemapisa66@gmail.com',
+		'simbadev30@gmail.com',
 	);
 	await page.getByRole('textbox', { name: 'Work email*' }).press('Tab');
 	await page.getByRole('link', { name: 'Forgot password?' }).press('Tab');
 	await page
 		.getByRole('textbox', { name: 'Password* Forgot password?' })
-		.fill('azrielMapisa22');
+		.fill('mapisa');
 	await page.getByRole('button', { name: 'Sign in' }).click();
 });
